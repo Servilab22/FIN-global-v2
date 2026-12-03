@@ -3,12 +3,12 @@ name: FIN Global V2 Engine
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 3 * * 1-5'
 
 jobs:
   generate-reports:
     runs-on: ubuntu-latest
-    timeout-minutes: 64
+    timeout-minutes: 88
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
